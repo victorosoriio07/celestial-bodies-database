@@ -45,6 +45,7 @@ SELECT * FROM planet;
 - Comandos para visualizar las tablas y su información.
 - Usar `JOIN` para unir tablas aunque al principio me costo.
 - Estructurar y trabajar de manera ordenada.
+
 Aclarar que lo que me costo al principio fueron las llaves foráneas, editar los datos de la tabla y JOIN. 
 
 ## Herramientas usadas
